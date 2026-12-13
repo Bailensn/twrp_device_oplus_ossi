@@ -1,0 +1,738 @@
+===== 属性 =====
+ro.vendor.build.fingerprint=OnePlus/PHK110/OP5913L1:17/CP2A.260605.016/B.419631d-1ae3b7b-1aefad6:user/release-keys
+ro.build.version.security_patch=2026-11-01
+ro.build.version.release=17
+ro.build.version.sdk=37
+ro.product.first_api_level=36
+ro.boot.slot_suffix=_a
+ro.boot.dynamic_partitions=true
+ro.boot.bootdevice=1d84000.ufshc
+ro.boot.usbcontroller=a600000.dwc3
+ro.hardware=qcom
+androidboot.hardware=
+
+===== by-name =====
+total 0
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 ALIGN_TO_128K_1 -> /dev/block/sdd1
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 ALIGN_TO_128K_2 -> /dev/block/sdf1
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 DRIVER -> /dev/block/sdf14
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 abl_a -> /dev/block/sde10
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 abl_b -> /dev/block/sde40
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 aop_a -> /dev/block/sde2
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 aop_b -> /dev/block/sde32
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 aop_config_a -> /dev/block/sde3
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 aop_config_b -> /dev/block/sde33
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 apdp -> /dev/block/sdb5
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 apdp_full -> /dev/block/sde78
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 apdpb -> /dev/block/sdc5
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 bluetooth_a -> /dev/block/sde7
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 bluetooth_b -> /dev/block/sde37
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 boot_a -> /dev/block/sde13
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 boot_b -> /dev/block/sde43
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 cdt -> /dev/block/sdd2
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 connsec -> /dev/block/sde72
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 cpucp_a -> /dev/block/sde22
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 cpucp_b -> /dev/block/sde52
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 ddr -> /dev/block/sdd3
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 devcfg_a -> /dev/block/sde14
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 devcfg_b -> /dev/block/sde44
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 devinfo -> /dev/block/sde60
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 dinfo -> /dev/block/sdd6
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 dip -> /dev/block/sde61
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 dsp_a -> /dev/block/sde11
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 dsp_b -> /dev/block/sde41
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 dtbo_a -> /dev/block/sde17
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 dtbo_b -> /dev/block/sde47
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 engineering_cdt_a -> /dev/block/sdd4
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 engineering_cdt_b -> /dev/block/sdd7
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 featenabler_a -> /dev/block/sde23
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 featenabler_b -> /dev/block/sde53
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 frp -> /dev/block/sda5
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 fsc -> /dev/block/sdf7
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 fsg -> /dev/block/sdf6
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 hyp_a -> /dev/block/sde5
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 hyp_b -> /dev/block/sde35
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 imagefv_a -> /dev/block/sde19
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 imagefv_b -> /dev/block/sde49
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 keymaster_a -> /dev/block/sde12
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 keymaster_b -> /dev/block/sde42
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 keystore -> /dev/block/sda4
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 last_parti -> /dev/block/sdc6
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 limits -> /dev/block/sde62
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 limits-cdsp -> /dev/block/sde63
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 logdump -> /dev/block/sde66
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 logfs -> /dev/block/sde65
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 mdcompress -> /dev/block/sde71
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 mdm1oemnvbktmp -> /dev/block/sdf8
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 mdtp_a -> /dev/block/sde9
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 mdtp_b -> /dev/block/sde39
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 mdtpsecapp_a -> /dev/block/sde8
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 mdtpsecapp_b -> /dev/block/sde38
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 metadata -> /dev/block/sda11
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 misc -> /dev/block/sda3
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 modem_a -> /dev/block/sde6
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 modem_b -> /dev/block/sde36
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 modemst1 -> /dev/block/sdf4
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 modemst2 -> /dev/block/sdf5
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 multiimgoem_a -> /dev/block/sdb4
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 multiimgoem_b -> /dev/block/sdc4
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 multiimgqti_a -> /dev/block/sdb3
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 multiimgqti_b -> /dev/block/sdc3
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 ocdt -> /dev/block/sdd5
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 oplus_sec_a -> /dev/block/sde27
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 oplus_sec_b -> /dev/block/sde56
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 oplusdycnvbk -> /dev/block/sdf2
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 oplusreserve1 -> /dev/block/sdf9
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 oplusreserve2 -> /dev/block/sdf10
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 oplusreserve3 -> /dev/block/sdf11
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 oplusreserve4 -> /dev/block/sdf12
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 oplusreserve5 -> /dev/block/sdf13
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 oplusstanvbk_a -> /dev/block/sdf3
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 oplusstanvbk_b -> /dev/block/sdf15
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 param -> /dev/block/sdf16
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 persist -> /dev/block/sda2
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 preisp_dt -> /dev/block/sdf18
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 preisp_dt_bk -> /dev/block/sdf19
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 preisp_otp -> /dev/block/sdf17
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 qmcs -> /dev/block/sde25
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 qupfw_a -> /dev/block/sde15
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 qupfw_b -> /dev/block/sde45
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 qweslicstore_a -> /dev/block/sde26
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 qweslicstore_b -> /dev/block/sde55
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 rawdump -> /dev/block/sda12
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 recovery_a -> /dev/block/sde28
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 recovery_b -> /dev/block/sde57
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 rtice -> /dev/block/sde75
+lrwxrwxrwx 1 root root 14 1970-06-17 16:45 sda -> /dev/block/sda
+lrwxrwxrwx 1 root root 14 1970-06-17 16:45 sdb -> /dev/block/sdb
+lrwxrwxrwx 1 root root 14 1970-06-17 16:45 sdc -> /dev/block/sdc
+lrwxrwxrwx 1 root root 14 1970-06-17 16:45 sdd -> /dev/block/sdd
+lrwxrwxrwx 1 root root 14 1970-06-17 16:45 sde -> /dev/block/sde
+lrwxrwxrwx 1 root root 14 1970-06-17 16:45 sdf -> /dev/block/sdf
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 secdata -> /dev/block/sde69
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 shrm_a -> /dev/block/sde20
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 shrm_b -> /dev/block/sde50
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 splash_a -> /dev/block/sde29
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 splash_b -> /dev/block/sde58
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 splash_odm -> /dev/block/sda13
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 spunvm -> /dev/block/sde74
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 ssd -> /dev/block/sda1
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 storsec -> /dev/block/sde67
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 super -> /dev/block/sda6
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 toolsfv -> /dev/block/sde64
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 tz_a -> /dev/block/sde4
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 tz_b -> /dev/block/sde34
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 tzsc -> /dev/block/sde73
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 uefi_a -> /dev/block/sde1
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 uefi_b -> /dev/block/sde31
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 uefisecapp_a -> /dev/block/sde18
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 uefisecapp_b -> /dev/block/sde48
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 uefivarstore -> /dev/block/sde68
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 userdata -> /dev/block/sda14
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 vbmeta_a -> /dev/block/sde16
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 vbmeta_b -> /dev/block/sde46
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 vbmeta_system_a -> /dev/block/sda7
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 vbmeta_system_b -> /dev/block/sda8
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 vbmeta_vendor_a -> /dev/block/sda9
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 vbmeta_vendor_b -> /dev/block/sda10
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 vendor_boot_a -> /dev/block/sde24
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 vendor_boot_b -> /dev/block/sde54
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 vm-bootsys_a -> /dev/block/sde21
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 vm-bootsys_b -> /dev/block/sde51
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 vm-data -> /dev/block/sde70
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 xbl_a -> /dev/block/sdb1
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 xbl_b -> /dev/block/sdc1
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 xbl_config_a -> /dev/block/sdb2
+lrwxrwxrwx 1 root root 15 1970-06-17 16:45 xbl_config_b -> /dev/block/sdc2
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 xbl_ramdump_a -> /dev/block/sde30
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 xbl_ramdump_b -> /dev/block/sde59
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 xbl_sc_logs -> /dev/block/sde77
+lrwxrwxrwx 1 root root 16 1970-06-17 16:45 xbl_sc_test_mode -> /dev/block/sde76
+
+===== /proc/partitions =====
+major minor  #blocks  name
+
+   1        0       8192 ram0
+   1        1       8192 ram1
+   1        2       8192 ram2
+   1        3       8192 ram3
+   1        4       8192 ram4
+   1        5       8192 ram5
+   1        6       8192 ram6
+   1        7       8192 ram7
+   1        8       8192 ram8
+   1        9       8192 ram9
+   1       10       8192 ram10
+   1       11       8192 ram11
+   1       12       8192 ram12
+   1       13       8192 ram13
+   1       14       8192 ram14
+   1       15       8192 ram15
+   7        0       5268 loop0
+   7        8     142992 loop1
+   7       16      22952 loop2
+   7       24      36356 loop3
+   7       32        672 loop4
+   7       40        336 loop5
+   7       48       9408 loop6
+   7       56       7812 loop7
+   7       64        764 loop8
+   7       72      63476 loop9
+   7       80      10112 loop10
+   7       88       3884 loop11
+   7       96       3556 loop12
+   7      104      21324 loop13
+   7      112       4728 loop14
+   7      120         52 loop15
+   8        0  495980544 sda
+   8        1          8 sda1
+   8        2      32768 sda2
+   8        3       1024 sda3
+   8        4        512 sda4
+   8        5        512 sda5
+   8        6   14680064 sda6
+   8        7         64 sda7
+   8        8         64 sda8
+   8        9         64 sda9
+   8       10         64 sda10
+   8       11      16384 sda11
+   8       12     262144 sda12
+   8       13      33424 sda13
+   8       14  480953404 sda14
+   8       16       8192 sdb
+   8       17       6144 sdb1
+   8       18        212 sdb2
+   8       19         32 sdb3
+   8       20         32 sdb4
+   8       21        256 sdb5
+   8       22       1472 sdb6
+   8       32       8192 sdc
+   8       33       6144 sdc1
+   8       34        212 sdc2
+   8       35         32 sdc3
+   8       36         32 sdc4
+   8       37        256 sdc5
+   8       38       1472 sdc6
+   8       48      32768 sdd
+   8       49        104 sdd1
+   8       50        128 sdd2
+   8       51       1024 sdd3
+   8       52       1024 sdd4
+   8       53        128 sdd5
+   8       54         16 sdd6
+   8       55       1024 sdd7
+   8       56      29276 sdd8
+   8       64    3219456 sde
+   8       65       5120 sde1
+   8       66        512 sde2
+   8       67        512 sde3
+   8       68       4096 sde4
+   8       69       8192 sde5
+   8       70     307200 sde6
+   8       71       4096 sde7
+   8       72       4096 sde8
+   8       73      32768 sde9
+   8       74       1024 sde10
+   8       75      65536 sde11
+   8       76        512 sde12
+   8       77     196608 sde13
+   8       78        128 sde14
+   8       79         80 sde15
+ 259        0         64 sde16
+ 259        1      24576 sde17
+ 259        2       2048 sde18
+ 259        3       2048 sde19
+ 259        4        128 sde20
+ 259        5     268436 sde21
+ 259        6       1024 sde22
+ 259        7        128 sde23
+ 259        8     196608 sde24
+ 259        9      30720 sde25
+ 259       10        256 sde26
+ 259       11      10240 sde27
+ 259       12     102400 sde28
+ 259       13      33424 sde29
+ 259       14       2048 sde30
+ 259       15       5120 sde31
+ 259       16        512 sde32
+ 259       17        512 sde33
+ 259       18       4096 sde34
+ 259       19       8192 sde35
+ 259       20     307200 sde36
+ 259       21       4096 sde37
+ 259       22       4096 sde38
+ 259       23      32768 sde39
+ 259       24       1024 sde40
+ 259       25      65536 sde41
+ 259       26        512 sde42
+ 259       27     196608 sde43
+ 259       28        128 sde44
+ 259       29         80 sde45
+ 259       30         64 sde46
+ 259       31      24576 sde47
+ 259       32       2048 sde48
+ 259       33       2048 sde49
+ 259       34        128 sde50
+ 259       35     268436 sde51
+ 259       36       1024 sde52
+ 259       37        128 sde53
+ 259       38     196608 sde54
+ 259       39        256 sde55
+ 259       40      10240 sde56
+ 259       41     102400 sde57
+ 259       42      33424 sde58
+ 259       43       2048 sde59
+ 259       44          4 sde60
+ 259       45       1024 sde61
+ 259       46          4 sde62
+ 259       47          4 sde63
+ 259       48       1024 sde64
+ 259       49       8192 sde65
+ 259       50     524288 sde66
+ 259       51        128 sde67
+ 259       52        512 sde68
+ 259       53         28 sde69
+ 259       54      33424 sde70
+ 259       55      20480 sde71
+ 259       56        128 sde72
+ 259       57        128 sde73
+ 259       58      32768 sde74
+ 259       59        512 sde75
+ 259       60         64 sde76
+ 259       61        128 sde77
+ 259       62        256 sde78
+ 259       63      17780 sde79
+   8       80     585728 sdf
+   8       81        104 sdf1
+   8       82      20480 sdf2
+   8       83      20480 sdf3
+   8       84       3072 sdf4
+   8       85       3072 sdf5
+   8       86       3072 sdf6
+   8       87        128 sdf7
+   8       88       2048 sdf8
+   8       89       8192 sdf9
+   8       90     262144 sdf10
+   8       91      65536 sdf11
+   8       92      32768 sdf12
+   8       93      65536 sdf13
+   8       94      32768 sdf14
+   8       95      20480 sdf15
+ 259       64       1024 sdf16
+ 259       65        512 sdf17
+ 259       66        128 sdf18
+ 259       67        128 sdf19
+ 259       68      44012 sdf20
+ 254        0        328 dm-0
+ 254        1        328 dm-1
+ 254        2          4 dm-2
+ 254        3        328 dm-3
+ 254        4        328 dm-4
+ 254        5        592 dm-5
+ 254        6         12 dm-6
+ 254        7    1289732 dm-7
+ 254        8       7084 dm-8
+ 254        9    4871156 dm-9
+ 254       10    1840056 dm-10
+ 254       11        340 dm-11
+ 254       12     156540 dm-12
+ 254       13    1031884 dm-13
+ 254       14    1002060 dm-14
+ 254       15     714484 dm-15
+ 254       16     158848 dm-16
+   7      128         20 loop16
+   7      136       2376 loop17
+   7      144       3996 loop18
+   7      152       5536 loop19
+   7      160        268 loop20
+   7      168      15100 loop21
+   7      176       2412 loop22
+   7      184       1176 loop23
+   7      192        372 loop24
+   7      200      33892 loop25
+   7      208        468 loop26
+   7      216      25536 loop27
+   7      224       3224 loop28
+   7      232       1288 loop29
+   7      240      23308 loop30
+   7      248       7544 loop31
+   7      256       5672 loop32
+   7      264       7656 loop33
+   7      272       2656 loop34
+   7      280       2024 loop35
+   7      288        172 loop36
+   7      296      10520 loop37
+   7      304      12308 loop38
+   7      312        272 loop39
+   7      320     137640 loop40
+   7      328       6672 loop41
+   7      336      13528 loop42
+   7      344       1168 loop43
+   7      352        956 loop44
+   7      360      12516 loop45
+ 253        0    7864320 zram0
+ 254       17  480953404 dm-17
+
+===== super 分区字节数 (BOARD_SUPER_PARTITION_SIZE) =====
+15032385536
+
+===== 逻辑块大小 (BOARD_FLASH_BLOCK_SIZE 参考) =====
+4096
+/sys/block/sda/queue/logical_block_size=4096
+/sys/block/sdb/queue/logical_block_size=4096
+/sys/block/sdc/queue/logical_block_size=4096
+/sys/block/sdd/queue/logical_block_size=4096
+/sys/block/sde/queue/logical_block_size=4096
+/sys/block/sdf/queue/logical_block_size=4096
+
+===== lpdump (BOARD_OPLUS_DYNAMIC_PARTITIONS_SIZE / group) =====
+Slot 0:
+Metadata version: 10.2
+Metadata size: 1756 bytes
+Metadata max size: 65536 bytes
+Metadata slot count: 3
+Header flags: virtual_ab_device
+Partition table:
+------------------------
+  Name: my_bigball_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 655 linear super 2048
+------------------------
+  Name: my_carrier_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 655 linear super 4096
+------------------------
+  Name: my_company_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 7 linear super 6144
+------------------------
+  Name: my_engineering_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 655 linear super 8192
+------------------------
+  Name: my_heytap_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 655 linear super 10240
+------------------------
+  Name: my_manifest_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 1183 linear super 12288
+------------------------
+  Name: my_preload_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 23 linear super 14336
+------------------------
+  Name: my_product_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 2579463 linear super 16384
+------------------------
+  Name: my_region_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 14167 linear super 2596864
+------------------------
+  Name: my_stock_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 9742311 linear super 2611200
+------------------------
+  Name: odm_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 3680111 linear super 12353536
+------------------------
+  Name: odm_dlkm_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 679 linear super 16033792
+------------------------
+  Name: product_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 313079 linear super 16035840
+------------------------
+  Name: system_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 2063767 linear super 16349184
+------------------------
+  Name: system_ext_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 2004119 linear super 18413568
+------------------------
+  Name: vendor_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 1428967 linear super 20418560
+------------------------
+  Name: vendor_dlkm_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 317695 linear super 21848064
+------------------------
+Super partition layout:
+------------------------
+super: 2048 .. 2704: my_bigball_a (656 sectors)
+super: 4096 .. 4752: my_carrier_a (656 sectors)
+super: 6144 .. 6152: my_company_a (8 sectors)
+super: 8192 .. 8848: my_engineering_a (656 sectors)
+super: 10240 .. 10896: my_heytap_a (656 sectors)
+super: 12288 .. 13472: my_manifest_a (1184 sectors)
+super: 14336 .. 14360: my_preload_a (24 sectors)
+super: 16384 .. 2595848: my_product_a (2579464 sectors)
+super: 2596864 .. 2611032: my_region_a (14168 sectors)
+super: 2611200 .. 12353512: my_stock_a (9742312 sectors)
+super: 12353536 .. 16033648: odm_a (3680112 sectors)
+super: 16033792 .. 16034472: odm_dlkm_a (680 sectors)
+super: 16035840 .. 16348920: product_a (313080 sectors)
+super: 16349184 .. 18412952: system_a (2063768 sectors)
+super: 18413568 .. 20417688: system_ext_a (2004120 sectors)
+super: 20418560 .. 21847528: vendor_a (1428968 sectors)
+super: 21848064 .. 22165760: vendor_dlkm_a (317696 sectors)
+------------------------
+Block device table:
+------------------------
+  Partition name: super
+  First sector: 2048
+  Size: 16642998272 bytes
+  Flags: none
+------------------------
+Group table:
+------------------------
+  Name: default
+  Maximum size: 0 bytes
+  Flags: none
+------------------------
+  Name: qti_dynamic_partitions_a
+  Maximum size: 16638803968 bytes
+  Flags: none
+------------------------
+  Name: cow
+  Maximum size: 0 bytes
+  Flags: none
+------------------------
+---------------
+Snapshot state:
+---------------
+Update state: none
+Using snapuserd: 0
+Using userspace snapshots: 0
+Using io_uring: 0
+Using o_direct: 0
+Using skip_verification: 0
+Cow op merge size (0 for uncapped): 0
+Worker thread count: 0
+Num verification threads: 0
+Verify block size: 0
+Using XOR compression: 0
+Current slot: _a
+Boot indicator: booting from unknown slot
+Rollback indicator: No such file or directory
+Forward merge indicator: No such file or directory
+Source build fingerprint: 
+
+===== bootconfig =====
+androidboot.hardware = "qcom"
+androidboot.memcg = "1"
+androidboot.usbcontroller = "a600000.dwc3"
+androidboot.bootdevice = "1d84000.ufshc"
+androidboot.boot_devices = "soc/1d84000.ufshc"
+androidboot.prjname = "22803"
+androidboot.startupmode = "hard_reset"
+androidboot.mode = "reboot"
+androidboot.product.hardware.sku = "0"
+androidboot.hw_region_id = "1"
+androidboot.serialno = "a5c31f7c"
+androidboot.baseband = "msm"
+androidboot.dtbo_idx = "1"
+androidboot.dtb_idx = "1"
+androidboot.force_normal_boot = "0"
+androidboot.fstab_suffix = "default"
+androidboot.verifiedbootstate = "orange"
+androidboot.keymaster = "1"
+androidboot.slot_suffix = "_a"
+
+===== cmdline =====
+stack_depot_disable=on kasan.stacktrace=off kvm-arm.mode=protected cgroup_disable=pressure cgroup.memory=nokmem console=ttyMSM0,115200n8 loglevel=6 kpti=0 log_buf_len=2M kernel.panic_on_rcu_stall=1 swiotlb=noforce loop.max_part=7 cgroup.memory=nokmem,nosocket pcie_ports=compat msm_rtb.filter=0x237 allow_mismatched_32bit_el0 kasan=off rcupdate.rcu_expedited=1 rcu_nocbs=0-7 ftrace_dump_on_oops pstore.compress=none cpufreq.default_governor=performance can.stats_timer=0 fsa4480_i2c.async_probe=1 slub_debug=- disable_dma32=on video=vfb:640x400,bpp=32,memsize=3072000 msm_geni_serial.con_enabled=0 bootconfig buildvariant=user  lk_version=V1.0 oplusboot.startupmode=hard_reset oplusboot.mode=reboot phx_rus_conf.main_on=1 phx_rus_conf.recovery_method=2 phx_rus_conf.kernel_time=240 phx_rus_conf.android_time=250 smooth_soc_switch=0 backcover_type= simcardnum.simcardnum=1 oplusboot.prjname=22803 oplus.avbkeysha256=2544763afe29a6da3a4a7a41ab88b1fd28a29e38bbd2debea4602b20cd838545 esim.status=0 device_info.ddr_info=1|9|0|6|16 oplusboot.rpmb_enabled=1 oplusboot.verifiedbootstate=orange oplusboot.serialno=a5c31f7c msm_drm.dsi_display0=qcom,mdss_dsi_oplus22803_nt37705_1240_2772_dsc_cmd: oplus_bsp_tp_custom.dsi_display0=qcom,mdss_dsi_oplus22803_nt37705_1240_2772_dsc_cmd:synaptics-s3910 rootwait ro init=/init
+===== 抽到的 blobs =====
+-rw-rw---- 1 u0_a326 media_rw 15392 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
+-rw-rw---- 1 u0_a326 media_rw 23984 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/bin/hw/android.hardware.keymaster@4.0-service-qti
+-rw-rw---- 1 u0_a326 media_rw 23992 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/bin/hw/android.hardware.keymaster@4.0-strongbox-service-qti
+-rw-rw---- 1 u0_a326 media_rw 24056 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/bin/hw/android.hardware.keymaster@4.1-service-qti
+-rw-rw---- 1 u0_a326 media_rw 36840 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/bin/hw/android.hardware.security.keymint-service-qti
+-rw-rw---- 1 u0_a326 media_rw 15264 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service
+-rw-rw---- 1 u0_a326 media_rw 15704 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/bin/hw/vendor.qti.hardware.qteeconnector@1.0-service
+-rw-rw---- 1 u0_a326 media_rw 28464 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/bin/qseecomd
+-rw-rw---- 1 u0_a326 media_rw 61156 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/android.hardware.gatekeeper@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 86452 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/android.hardware.gnss.measurement_corrections@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 60620 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/android.hardware.gnss.measurement_corrections@1.1.so
+-rw-rw---- 1 u0_a326 media_rw 98208 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/android.hardware.keymaster@3.0.so
+-rw-rw---- 1 u0_a326 media_rw 114444 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/android.hardware.keymaster@4.0.so
+-rw-rw---- 1 u0_a326 media_rw 82188 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/android.hardware.keymaster@4.1.so
+-rw-rw---- 1 u0_a326 media_rw 55120 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/android.hidl.allocator@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 2484 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/android.hidl.memory.block@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 242820 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/com.qti.feature2.fusion.so
+-rw-rw---- 1 u0_a326 media_rw 222680 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/com.qti.feature2.statsregeneration.so
+-rw-rw---- 1 u0_a326 media_rw 10924 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/com.qualcomm.mcx.distortionmapper.so
+-rw-rw---- 1 u0_a326 media_rw 167476 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
+-rw-rw---- 1 u0_a326 media_rw 21096 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libQSEEComAPI.so
+-rw-rw---- 1 u0_a326 media_rw 87204 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libbluetooth_audio_session.so
+-rw-rw---- 1 u0_a326 media_rw 146496 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libbluetooth_audio_session_qti.so
+-rw-rw---- 1 u0_a326 media_rw 183612 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libbluetooth_audio_session_qti_2_1.so
+-rw-rw---- 1 u0_a326 media_rw 27696 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libbt-hidlclient.so
+-rw-rw---- 1 u0_a326 media_rw 208520 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libcodec2_hidl@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 75848 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libcodec2_hidl_plugin.so
+-rw-rw---- 1 u0_a326 media_rw 19892 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libcpion.so
+-rw-rw---- 1 u0_a326 media_rw 83596 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libdisplayconfig.qti.so
+-rw-rw---- 1 u0_a326 media_rw 3300 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libdisplaydebug.so
+-rw-rw---- 1 u0_a326 media_rw 81608 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libdisplayqos.so
+-rw-rw---- 1 u0_a326 media_rw 30388 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libdisplayskuutils.so
+-rw-rw---- 1 u0_a326 media_rw 33068 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libdrmfs.so
+-rw-rw---- 1 u0_a326 media_rw 25240 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libesesbprovision.so
+-rw-rw---- 1 u0_a326 media_rw 2348 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libhidltransport.so
+-rw-rw---- 1 u0_a326 media_rw 99740 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libhwconfigurationutil.so
+-rw-rw---- 1 u0_a326 media_rw 57088 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libkeymaster_messages.so
+-rw-rw---- 1 u0_a326 media_rw 17960 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libkeymasterdeviceutils.so
+-rw-rw---- 1 u0_a326 media_rw 62404 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libkeymasterprovision.so
+-rw-rw---- 1 u0_a326 media_rw 145256 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libkeymasterutils.so
+-rw-rw---- 1 u0_a326 media_rw 46960 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libkeystore-engine-wifi-hidl.so
+-rw-rw---- 1 u0_a326 media_rw 15472 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libkeystore-wifi-hidl.so
+-rw-rw---- 1 u0_a326 media_rw 74144 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/liblocation_api.so
+-rw-rw---- 1 u0_a326 media_rw 495980 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/liblocationservice.so
+-rw-rw---- 1 u0_a326 media_rw 41556 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/liblocationservice_glue.so
+-rw-rw---- 1 u0_a326 media_rw 21120 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libmfGhostDetection.so
+-rw-rw---- 1 u0_a326 media_rw 13576 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libnetmgr_nr_fusion.so
+-rw-rw---- 1 u0_a326 media_rw 145160 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libqtikeymaster4.so
+-rw-rw---- 1 u0_a326 media_rw 173460 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libqtikeymint.so
+-rw-rw---- 1 u0_a326 media_rw 151260 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libscveObjectSegmentation.so
+-rw-rw---- 1 u0_a326 media_rw 907000 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libsdmextension.so
+-rw-rw---- 1 u0_a326 media_rw 57320 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libsensor_calibration.so
+-rw-rw---- 1 u0_a326 media_rw 26372 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libsfeShiftExtrapolation.so
+-rw-rw---- 1 u0_a326 media_rw 100724 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libspcom.so
+-rw-rw---- 1 u0_a326 media_rw 10840 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libspl.so
+-rw-rw---- 1 u0_a326 media_rw 104600 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libsplh.so
+-rw-rw---- 1 u0_a326 media_rw 4375560 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libswregistrationalgo.so
+-rw-rw---- 1 u0_a326 media_rw 46832 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libvppimmotion.so
+-rw-rw---- 1 u0_a326 media_rw 2374796 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libwvhidl.so
+-rw-rw---- 1 u0_a326 media_rw 27144 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libwfddisplayconfig_vendor.so
+-rw-rw---- 1 u0_a326 media_rw 23256 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libwfdmodulehdcpsession.so
+-rw-rw---- 1 u0_a326 media_rw 70496 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libwfdsessionmodule.so
+-rw-rw---- 1 u0_a326 media_rw 73656 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libwfdsourcesession_proprietary.so
+-rw-rw---- 1 u0_a326 media_rw 125936 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.color@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 86988 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.color@1.1.so
+-rw-rw---- 1 u0_a326 media_rw 93596 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.color@1.2.so
+-rw-rw---- 1 u0_a326 media_rw 101988 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.color@1.3.so
+-rw-rw---- 1 u0_a326 media_rw 106000 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.color@1.4.so
+-rw-rw---- 1 u0_a326 media_rw 119092 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.color@1.5.so
+-rw-rw---- 1 u0_a326 media_rw 121772 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.color@1.6.so
+-rw-rw---- 1 u0_a326 media_rw 127020 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.color@1.7.so
+-rw-rw---- 1 u0_a326 media_rw 91224 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 74248 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.1.so
+-rw-rw---- 1 u0_a326 media_rw 162688 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.10.so
+-rw-rw---- 1 u0_a326 media_rw 130616 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.11.so
+-rw-rw---- 1 u0_a326 media_rw 78492 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.2.so
+-rw-rw---- 1 u0_a326 media_rw 82920 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.3.so
+-rw-rw---- 1 u0_a326 media_rw 88596 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.4.so
+-rw-rw---- 1 u0_a326 media_rw 92076 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.5.so
+-rw-rw---- 1 u0_a326 media_rw 97928 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.6.so
+-rw-rw---- 1 u0_a326 media_rw 113820 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.7.so
+-rw-rw---- 1 u0_a326 media_rw 113076 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.8.so
+-rw-rw---- 1 u0_a326 media_rw 118660 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@1.9.so
+-rw-rw---- 1 u0_a326 media_rw 88240 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.config@2.0.so
+-rw-rw---- 1 u0_a326 media_rw 52560 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.display.postproc@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 19328 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.oplus.hardware.cameraextension-V1-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 59732 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.oplus.hardware.communicationcenter-V1-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 61944 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.oplus.hardware.communicationcenter-V2-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 95036 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.pixelworks.hardware.display@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 204408 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.pixelworks.hardware.display@1.1.so
+-rw-rw---- 1 u0_a326 media_rw 156352 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.pixelworks.hardware.display@1.2.so
+-rw-rw---- 1 u0_a326 media_rw 124328 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.data.connection@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 61816 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.data.connection@1.1.so
+-rw-rw---- 1 u0_a326 media_rw 24300 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.data.connectionfactory-V1-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 54748 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.allocator@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 54728 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.allocator@3.0.so
+-rw-rw---- 1 u0_a326 media_rw 53532 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.allocator@4.0.so
+-rw-rw---- 1 u0_a326 media_rw 140344 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.composer@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 171396 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.composer@2.0.so
+-rw-rw---- 1 u0_a326 media_rw 312568 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.composer@3.0.so
+-rw-rw---- 1 u0_a326 media_rw 340616 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.composer@3.1.so
+-rw-rw---- 1 u0_a326 media_rw 97460 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.ims.connection@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 87548 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.mapper@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 102844 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.mapper@1.1.so
+-rw-rw---- 1 u0_a326 media_rw 81140 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.mapper@4.0.so
+-rw-rw---- 1 u0_a326 media_rw 97624 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.mapperextensions@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 87768 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.mapperextensions@1.1.so
+-rw-rw---- 1 u0_a326 media_rw 96644 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.mapperextensions@1.2.so
+-rw-rw---- 1 u0_a326 media_rw 87536 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/liblog.so
+-rw-rw---- 1 u0_a326 media_rw 23856 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libops.so
+-rw-rw---- 1 u0_a326 media_rw 46096 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/librpmb.so
+-rw-rw---- 1 u0_a326 media_rw 15264 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libssd.so
+-rw-rw---- 1 u0_a326 media_rw 177040 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libbinder_ndk.so
+-rw-rw---- 1 u0_a326 media_rw 19816 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libxtadapter.so
+-rw-rw---- 1 u0_a326 media_rw 165552 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libqseed3.so
+-rw-rw---- 1 u0_a326 media_rw 3134688 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libandroid_runtime.so
+-rw-rw---- 1 u0_a326 media_rw 14640 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libvndksupport.so
+-rw-rw---- 1 u0_a326 media_rw 69452 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.config-V1-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 72324 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.config-V2-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 73080 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.config-V3-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 73872 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.config-V4-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 74692 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.config-V5-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 74588 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.config-V6-ndk_platform.so
+-rw-rw---- 1 u0_a326 media_rw 92760 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.demura@2.0.so
+-rw-rw---- 1 u0_a326 media_rw 73492 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.mapper@2.0.so
+-rw-rw---- 1 u0_a326 media_rw 70652 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.display.mapper@3.0.so
+-rw-rw---- 1 u0_a326 media_rw 87696 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.qseecom@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 844064 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.wifidisplaysession@1.0.so
+-rw-rw---- 1 u0_a326 media_rw 72568 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl.so
+-rw-rw---- 1 u0_a326 media_rw 1507664 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libc.so
+-rw-rw---- 1 u0_a326 media_rw 57296 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libQTEEConnector_listener.so
+-rw-rw---- 1 u0_a326 media_rw 19168 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libdrmtime.so
+-rw-rw---- 1 u0_a326 media_rw 14784 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libqti_vndfwk_detect_vendor.so
+-rw-rw---- 1 u0_a326 media_rw 61024 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libgeofencing.so
+-rw-rw---- 1 u0_a326 media_rw 416672 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libgnss.so
+-rw-rw---- 1 u0_a326 media_rw 357448 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libhdr_tm.so
+-rw-rw---- 1 u0_a326 media_rw 71984 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libqti-perfd-client.so
+-rw-rw---- 1 u0_a326 media_rw 163264 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libOpenCL.so
+-rw-rw---- 1 u0_a326 media_rw 657096 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libc_malloc_debug.so
+-rw-rw---- 1 u0_a326 media_rw 40200 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libnetd_client.so
+-rw-rw---- 1 u0_a326 media_rw 229792 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libcdfw.so
+-rw-rw---- 1 u0_a326 media_rw 58984 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libloc_api_wds.so
+-rw-rw---- 1 u0_a326 media_rw 192728 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libloc_eng_hub.so
+-rw-rw---- 1 u0_a326 media_rw 32176 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/liblocdiagiface.so
+-rw-rw---- 1 u0_a326 media_rw 44192 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libhdr_backlight_adapter.so
+-rw-rw---- 1 u0_a326 media_rw 3547424 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libCB.so
+-rw-rw---- 1 u0_a326 media_rw 2179304 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libgsl.so
+-rw-rw---- 1 u0_a326 media_rw 307088 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/lib64/libq3dtools_adreno.so
+-rw-rw---- 1 u0_a326 media_rw 1913 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/etc/vintf/manifest/android.hardware.security.keymint-service-qti.xml
+-rw-rw---- 1 u0_a326 media_rw 135 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
+-rw-rw---- 1 u0_a326 media_rw 187 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc
+-rw-rw---- 1 u0_a326 media_rw 320 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/etc/init/android.hardware.security.keymint-service-qti.rc
+-rw-rw---- 1 u0_a326 media_rw 317 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/etc/init/qseecomd.rc
+-rw-rw---- 1 u0_a326 media_rw 308 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc
+-rw-rw---- 1 u0_a326 media_rw 520 2026-12-14 00:42 /sdcard/Download/yarp_ossi/recovery/root/vendor/etc/oplus_avb.pubkey

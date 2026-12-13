@@ -1,0 +1,33 @@
+# 来自官方 recovery ramdisk，附加高通解密所需项
+on init
+    write /sys/class/backlight/panel0-backlight/brightness 200
+    setprop sys.usb.configfs 1
+
+on property:ro.boot.usbcontroller=*
+    setprop sys.usb.controller ${ro.boot.usbcontroller}
+    wait /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode
+    write /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode peripheral
+    wait /sys/class/udc/${ro.boot.usbcontroller} 1
+
+on fs
+    wait /dev/block/platform/soc/${ro.boot.bootdevice}
+    symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
+    chmod 0660 /dev/qseecom
+    chown system drmrpc /dev/qseecom
+    chmod 0664 /dev/ion
+    chown system system /dev/ion
+
+# ---- 启动 vendor TEE（blobs 见 recovery/root/vendor/）----
+# qseecomd 必须在 keymaster/gatekeeper 之前跑起来，否则 FBE 解不开
+import /vendor/etc/init/qseecomd.rc
+import /vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc
+import /vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc
+import /vendor/etc/init/android.hardware.security.keymint-service-qti.rc
+import /vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
+
+on fs
+    start gatekeeper-1-0
+
+# 若同时引入 android_device_qcom_twrp-common（提供 prepdecrypt / qcom_decrypt_fbe），
+# 取消下一行注释；BOARD_USES_QCOM_FBE_DECRYPTION 与 device.mk 里的 packages 已配好
+# import /init.recovery.qcom_decrypt.rc

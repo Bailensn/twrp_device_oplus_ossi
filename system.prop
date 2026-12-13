@@ -1,0 +1,27 @@
+# 实测自当前系统 (getprop / /proc/bootconfig)，与 recovery 内 blobs 同源
+# 注意：旧 recovery.img 是 ossi:12/SDK32/2026-05，当前系统是 Android 17/SDK37
+ro.product.device=OP5913L1
+ro.product.name=PHK110
+ro.product.brand=OnePlus
+ro.product.manufacturer=OnePlus
+ro.product.model=PHK110
+ro.vendor.build.fingerprint=OnePlus/PHK110/OP5913L1:17/CP2A.260605.016/B.419631d-1ae3b7b-1aefad6:user/release-keys
+ro.build.version.sdk=37
+ro.build.version.release=17
+ro.build.version.security_patch=2026-11-01
+ro.product.first_api_level=36
+ro.boot.dynamic_partitions=true
+ro.boot.slot_suffix=_a
+ro.boot.bootdevice=1d84000.ufshc
+ro.boot.usbcontroller=a600000.dwc3
+
+androidboot.hardware=qcom
+androidboot.memcg=1
+androidboot.boot_devices=soc/1d84000.ufshc
+androidboot.prjname=22803
+androidboot.fstab_suffix=default
+androidboot.verifiedbootstate=orange
+persist.sys.usb.config=adb
+
+# 解密相关
+vendor.gatekeeper.disable_spu=true

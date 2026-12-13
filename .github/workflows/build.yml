@@ -56,9 +56,9 @@ on:
         required: true
         default: '104857600'
       CCACHE_MAXSIZE:
-        description: ccache 上限
+        description: ccache 上限（hosted runner 磁盘紧，默认 3G）
         required: true
-        default: 5G
+        default: 3G
       PUBLISH_RELEASE:
         description: 发布 Release
         required: false
@@ -260,10 +260,18 @@ jobs:
           lunch "${{ inputs.LUNCH_TARGET }}"
           PART="${{ inputs.BUILD_TARGET }}"
           [ "$PART" = "vendor_boot" ] && PART="vendorboot"
-          ( while :; do echo "[$(date -u +%H:%M:%S)]"; free -h; sleep 10; done ) & LOOP=$!
+          echo "===== 编译前资源 ====="
+          free -h; df -h "$GITHUB_WORKSPACE" /; ccache -s || true
+          # 4 核 16G hosted runner：mka 默认 -j$(nproc) 会 OOM 掉 runner 心跳，显式限 -j2
+          ( while :; do echo "[$(date -u +%H:%M:%S)]"; free -h; df -h "$GITHUB_WORKSPACE" / | tail -n +1; sleep 30; done ) & LOOP=$!
           trap 'kill "$LOOP" 2>/dev/null || true' EXIT
-          set -o pipefail
-          mka "${PART}image" 2>&1 | tee "${{ github.workspace }}/build.log"
+          LOG="${{ github.workspace }}/build.log"
+          # 不实时上报海量 ninja 日志，只写文件；失败才 tail，避免拖垮 runner 心跳
+          if ! m -j2 "${PART}image" > "$LOG" 2>&1; then
+            tail -n 300 "$LOG"
+            exit 1
+          fi
+          tail -n 30 "$LOG"
           kill "$LOOP" || true
           # AOSP: out 目录名 = TARGET_DEVICE(=PRODUCT_DEVICE)，不是 TARGET_PRODUCT(=PRODUCT_NAME)
           DEV="${TARGET_DEVICE:-ossi}"

@@ -84,14 +84,16 @@ jobs:
           df -h /
           sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc \
                       /usr/local/share/boost /usr/local/lib/node_modules || true
+          sudo find /tmp -maxdepth 1 -name 'apt-dpkg-install-*' -exec rm -rf {} + 2>/dev/null || true
+          sudo journalctl --vacuum-size=50M 2>/dev/null || true
           sudo apt-get clean || true
           df -h /
 
       - name: Maximize build space
         uses: easimon/maximize-build-space@master
         with:
-          root-reserve-mb: 2048
-          swap-size-mb: 4096
+          root-reserve-mb: 4096
+          swap-size-mb: 1024
           remove-dotnet: 'true'
           remove-android: 'true'
           remove-haskell: 'true'
@@ -109,18 +111,26 @@ jobs:
       - name: Install deps
         run: |
           sudo mkdir -p "$GITHUB_WORKSPACE/.apt-lists/partial" \
-                        "$GITHUB_WORKSPACE/.apt-cache/archives/partial"
-          printf 'Dir::State::lists "%s/.apt-lists";\nDir::Cache "%s/.apt-cache";\n' \
+                        "$GITHUB_WORKSPACE/.apt-cache/archives/partial" \
+                        "$GITHUB_WORKSPACE/.tmp"
+          printf 'Dir::State::lists "%s/.apt-lists";\nDir::Cache "%s/.apt-cache";\nAPT::Keep-Downloaded-Packages "false";\n' \
             "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE" \
             | sudo tee /etc/apt/apt.conf.d/99yarp-apt
-          sudo apt update
-          sudo apt install -y git-core gnupg flex bison build-essential zip curl cpio \
+          # dpkg 解包临时目录默认 /tmp（根盘），显式挪到大卷
+          sudo env TMPDIR="$GITHUB_WORKSPACE/.tmp" apt update
+          sudo env TMPDIR="$GITHUB_WORKSPACE/.tmp" apt install -y \
+            git-core gnupg flex bison build-essential zip curl cpio \
             zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 \
             libncurses-dev lib32ncurses-dev x11proto-core-dev libx11-dev \
             lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig \
             python3 python3-pip bc ccache rsync libssl-dev liblz4-tool lz4 zstd \
             openjdk-17-jdk-headless
-          sudo apt install -y brotli erofs-utils protobuf-compiler || true
+          sudo env TMPDIR="$GITHUB_WORKSPACE/.tmp" apt install -y \
+            brotli erofs-utils protobuf-compiler || true
+          sudo apt-get clean
+          rm -f "$GITHUB_WORKSPACE"/.apt-cache/archives/*.deb || true
+          echo "===== 依赖装完磁盘 ====="
+          df -h / "$GITHUB_WORKSPACE"
           if ! command -v repo >/dev/null 2>&1; then
             sudo curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo \
               -o /usr/local/bin/repo
@@ -133,7 +143,7 @@ jobs:
           ccache -M "${{ inputs.CCACHE_MAXSIZE }}" || true
           # zram 尽力而为，失败不影响（maximize 已给 4G swap）
           ( sudo modprobe zram num_devices=1 && \
-            echo 4G | sudo tee /sys/block/zram0/disksize && \
+            echo 2G | sudo tee /sys/block/zram0/disksize && \
             sudo mkswap /dev/zram0 && sudo swapon /dev/zram0 ) || true
           free -h
 

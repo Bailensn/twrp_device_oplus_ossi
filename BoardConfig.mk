@@ -1,6 +1,7 @@
 DEVICE_PATH := device/oplus/ossi
 
 # ---- 架构（SM8475 / taro，arm64）----
+TARGET_COPY_OUT_VENDOR := vendor
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-a
 TARGET_CPU_ABI := arm64-v8a
